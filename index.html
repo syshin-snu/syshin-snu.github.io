@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suyeon Shin</title>
+<style>
+:root{font:15px/1.6 "Avenir Next",Avenir,system-ui,sans-serif;color:#1f2933;background:#fff}
+body{max-width:850px;margin:64px auto;padding:0 24px}
+header,article{display:grid;grid-template-columns:180px minmax(0,1fr);gap:28px}
+header{grid-template-columns:224px minmax(0,1fr)}
+h1,h2,h3,p{margin:0} h1{font-size:2.3rem;line-height:1.2;margin-bottom:12px}
+h2{font-size:1.45rem;margin-bottom:14px} h3{font-size:1rem;line-height:1.4}
+header p+p,article p{margin-top:6px} header .contact{margin-top:12px}
+section{border-top:1px solid #dce3e8;margin-top:32px;padding-top:24px}
+a{color:#215f87;text-underline-offset:3px}
+.photo,.pending{background:#edf3f6;border-radius:6px;display:grid;place-items:center;color:#435869;text-align:center;font-size:.875rem;padding:12px}
+.profile-photo{display:block;width:100%;height:auto;border-radius:8px}.pending{min-height:90px}
+.news-feed{max-block-size:6.7rem;overflow-y:auto;scrollbar-gutter:stable;background:#f1f5f8;border-radius:6px;padding-inline:12px}
+.news-feed:focus-visible{outline:2px solid #215f87;outline-offset:3px}
+.news-feed ul{list-style:none;padding:0;margin:0}
+.news-feed li{display:grid;grid-template-columns:78px 1fr;gap:8px;padding-block:4px;font-size:.875rem}
+.news-feed li+li{border-top:1px solid #e9eef1}
+time{font-variant-numeric:tabular-nums;color:#475867}
+article{padding:18px 0;border-bottom:1px solid #e9eef1;align-items:start}
+article img{width:100%;height:112px;object-fit:contain;display:block} .meta{color:#475867}
+.research-note{font-size:.8125rem;color:#475867;margin-top:-6px}
+article h3{font-size:1.125rem;font-weight:700}
+article .authors{font-size:.9375rem}
+article .meta{font-size:.875rem;font-weight:600}
+.venue-marker{color:#25648a}
+article .paper-links{font-size:.8125rem}
+@media(max-width:560px){body{margin:32px auto;padding:0 20px}header,article{grid-template-columns:1fr;gap:12px}.profile-photo{width:160px;max-width:100%}article figure{max-width:240px}}
+figure{margin:0}
+#teaching,#service{margin-bottom:8px}
+.teaching-list{list-style:none;margin:0;padding:0}
+.teaching-list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:baseline;padding-block:3px}
+.teaching-list li+li{border-top:1px solid #e9eef1}
+.teaching-heading{min-width:0}
+.teaching-name{color:#215f87}
+.teaching-date{color:#475867;font-size:.875rem;white-space:nowrap}
+.teaching-description{color:#475867;font-size:.9375rem}
+@media(max-width:560px){.teaching-list li{grid-template-columns:1fr}.teaching-date{font-size:.85rem}}
+</style>
+</head>
+<body>
+<header>
+<img class="profile-photo" src="suyeon-shin-profile.png" alt="Suyeon Shin" width="784" height="800">
+<div><h1>Suyeon Shin</h1>
+<p>I’m a Ph.D. candidate in Artificial Intelligence at Seoul National University, where I conduct research in the <a href="https://bi.snu.ac.kr/">Bio-Intelligence Lab</a> under the supervision of Prof. <a href="https://scholar.google.com/citations?hl=en&amp;user=sYTUOu8AAAAJ">Byoung-Tak Zhang</a> and Prof. <a href="https://gsds.snu.ac.kr/people-post/hyung-sin-kim/">Hyung-Sin Kim</a>. My research focuses on embodied AI and robot learning, with interests in vision-language-action (VLA) models, language-guided planning, and adaptive policies for robotic manipulation.</p>
+<p class="contact"><a href="mailto:tlstndus2560@snu.ac.kr">Email</a> · <a href="https://scholar.google.com/citations?user=-Z9e_SAAAAAJ&amp;hl=en">Google Scholar</a> · <a href="https://github.com/syshin-snu">GitHub</a></p></div>
+</header>
+<section aria-labelledby="news"><h2 id="news">News</h2>
+<div class="news-feed" role="region" aria-labelledby="news" tabindex="0"><ul>
+<li><time datetime="2026-12">2026.12</time><span>The <em>B2FF</em> <a href="https://github.com/syshin-snu/b2ff">code</a> and <a href="https://syshin-snu.github.io/b2ff/">project page</a> are available. <span aria-hidden="true">🚀</span></span></li>
+<li><time datetime="2026-09">2026.09</time><span><em>Back to the Familiar Future</em> was accepted to CoRL 2026. <span aria-hidden="true">🤖</span></span></li>
+<li><time datetime="2026-07">2026.07</time><span>We presented <em>B2FF</em> at the RSS 2026 Failure Recovery Workshop. <span aria-hidden="true">🤖</span></span></li>
+<li><time datetime="2025-01">2025.01</time><span><em>Socratic Planner</em> was accepted to ICRA 2025. <span aria-hidden="true">🎉</span></span></li>
+<li><time datetime="2024-11">2024.11</time><span><em>Relaxed HLP</em> was accepted to IEEE BigComp 2025. <span aria-hidden="true">✨</span></span></li>
+<li><time datetime="2024-01">2024.01</time><span><em>HAPFI</em> was accepted to ICRA 2024. <span aria-hidden="true">🚀</span></span></li>
+</ul></div></section>
+<section aria-labelledby="research"><h2 id="research">Research</h2>
+<p class="research-note">* Equal contribution among marked authors. † Co-corresponding authors.</p>
+<article><figure><img src="https://arxiv.org/html/2606.09258v3/figure_1.png" alt="B2FF overview showing recovery toward a pre-imagined visual milestone"></figure><div><h3>Back to the Familiar Future: Failure Recovery for VLA Policies via Pre-Imagined Milestone Selection</h3><p class="authors"><strong>Suyeon Shin</strong>, Juwon Kim, Hyeonbin Park, Hyunseo Kim, Hyundo Lee, Hyung-Sin Kim†, Byoung-Tak Zhang†</p><p class="meta"><span class="venue-marker" aria-hidden="true">@</span> CoRL 2026<br><span class="venue-marker" aria-hidden="true">@</span> RSS 2026 Failure Recovery Workshop</p><p class="paper-links"><a href="https://arxiv.org/abs/2606.09258">Paper</a> · <a href="https://syshin-snu.github.io/b2ff/">Project page</a> · <a href="https://github.com/syshin-snu/b2ff">Code</a></p></div></article>
+<article><figure><img src="https://arxiv.org/html/2404.15190v2/figure/figure_overview.png" alt="Socratic Planner overview comparing self-questioning and visual replanning with prior methods"></figure><div><h3>Socratic Planner: Self-QA-Based Zero-Shot Planning for Embodied Instruction Following</h3><p class="authors"><strong>Suyeon Shin</strong>, Sujin Jeon*, Junghyun Kim*, Gi-Cheon Kang*, Byoung-Tak Zhang</p><p class="meta"><span class="venue-marker" aria-hidden="true">@</span> ICRA 2025 · Oral</p><p class="paper-links"><a href="https://snu.elsevierpure.com/en/publications/socratic-planner-self-qa-based-zero-shot-planning-for-embodied-in/">Paper</a> · <a href="https://arxiv.org/abs/2404.15190">arXiv</a> · <a href="https://github.com/syshin-snu/Socratic-Planner">Code</a></p></div></article>
+<article><figure><img src="relaxed-hlp-figure.png" alt="Figure 1 from Relaxed HLP showing an embodied agent completing a tomato preparation task"></figure><div><h3>Relaxed HLP: A Metric for Flexible High-Level Plan Evaluation in Embodied Environments</h3><p class="authors"><strong>Suyeon Shin</strong>, Byoung-Tak Zhang</p><p class="meta"><span class="venue-marker" aria-hidden="true">@</span> IEEE BigComp 2025 · Oral</p><p class="paper-links"><a href="https://doi.org/10.1109/BigComp64353.2025.00061">Paper</a></p></div></article>
+<article><figure><img src="https://arxiv.org/html/2407.16533v1/eif_overview.png" alt="HAPFI planning procedure for embodied instruction following"></figure><div><h3>HAPFI: History-Aware Planning based on Fused Information</h3><p class="authors">Sujin Jeon*, <strong>Suyeon Shin</strong>*, Byoung-Tak Zhang</p><p class="meta"><span class="venue-marker" aria-hidden="true">@</span> ICRA 2024 · Oral</p><p class="paper-links"><a href="https://arxiv.org/abs/2407.16533">Paper</a></p></div></article>
+<article><figure><img src="https://arxiv.org/html/2307.05963v1/figures/first_page.png" alt="Examples of language-guided robotic manipulation from the GVCCI paper"></figure><div><h3>GVCCI: Lifelong Learning of Visual Grounding for Language-Guided Robotic Manipulation</h3><p class="authors">Junghyun Kim, Gi-Cheon Kang*, Jaein Kim*, <strong>Suyeon Shin</strong>, Byoung-Tak Zhang</p><p class="meta"><span class="venue-marker" aria-hidden="true">@</span> IROS 2023 · Oral</p><p class="paper-links"><a href="https://arxiv.org/abs/2307.05963">Paper</a> · <a href="https://github.com/JHKim-snu/GVCCI">Code</a></p></div></article>
+
+</section>
+<section aria-labelledby="teaching">
+<h2 id="teaching">Teaching &amp; Mentoring</h2>
+<ul class="teaching-list">
+<li><div class="teaching-heading"><span class="teaching-name">SNU · Basic Computing</span> <span class="teaching-description">· Taught Python programming and data analysis in undergraduate lab sessions.</span></div><span class="teaching-date">2023–Present</span></li>
+<li><div class="teaching-heading"><span class="teaching-name">SNU · Computing Essentials</span> <span class="teaching-description">· Teaching assistant for data analysis and algorithms.</span></div><span class="teaching-date">2023</span></li>
+<li><div class="teaching-heading"><span class="teaching-name">Samsung AI EXPERT Program</span> <span class="teaching-description">· Teaching assistant for machine learning and programming.</span></div><span class="teaching-date">2023, 2026</span></li>
+<li><div class="teaching-heading"><span class="teaching-name">POSCO DX AI Youth Challenge</span> <span class="teaching-description">· Mentored participants on AI projects.</span></div><span class="teaching-date">2025, 2026</span></li>
+</ul>
+</section>
+<section aria-labelledby="service">
+<h2 id="service">Academic Service</h2>
+<p class="teaching-name">Reviewer</p>
+<ul class="teaching-list">
+<li><span>IEEE Robotics and Automation Letters (RA-L)</span><time class="teaching-date" datetime="2026">2026</time></li>
+<li><span>IEEE International Conference on Robotics and Automation (ICRA)</span><time class="teaching-date" datetime="2026">2026</time></li>
+</ul>
+</section>
+</body>
+</html>
